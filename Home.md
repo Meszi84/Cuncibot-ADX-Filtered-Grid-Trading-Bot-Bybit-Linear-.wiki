@@ -83,20 +83,20 @@ bármely modern Linux disztró
 
 3.1 Rendszer frissítése
 
-sudo apt update && sudo apt upgrade -y
+```sudo apt update && sudo apt upgrade -y```
 
 3.2 Szükséges csomagok
 
-sudo apt install -y \
+```sudo apt install -y \
   python3 \
   python3-pip \
   python3-venv \
   git \
-  tzdata
+  tzdata```
 
 Ellenőrzés:
 
-python3 --version
+```python3 --version```
 
 Elvárt: Python 3.10+
 
@@ -107,12 +107,12 @@ Elvárt: Python 3.10+
 
 Virtuális környezet létrehozása:
 
-python3 -m venv .venv
-source .venv/bin/activate
+```python3 -m venv .venv
+source .venv/bin/activate```
 
 Ha aktív, ilyet látsz:
 
-(.venv) user@server:~/cuncibot$
+```(.venv) user@server:~/cuncibot$```
 
 
 ---
@@ -121,7 +121,7 @@ Ha aktív, ilyet látsz:
 
 5.1 requirements.txt használata
 
-pip install -r requirements.txt
+```pip install -r requirements.txt```
 
 A fájl tartalma:
 
@@ -149,12 +149,12 @@ Ajánlott: IP whitelist
 
 6.2 Environment variable beállítása
 
-export BYBIT_API_KEY="your_api_key"
-export BYBIT_API_SECRET="your_api_secret"
+```export BYBIT_API_KEY="your_api_key"
+export BYBIT_API_SECRET="your_api_secret"```
 
 Ellenőrzés:
 
-echo $BYBIT_API_KEY
+```echo $BYBIT_API_KEY```
 
 
 ---
@@ -211,7 +211,7 @@ A bot minden beállítása a CFG dictben van.
 
 8. Indítás
 
-python bot.py
+```python bot.py```
 
 Sikeres indulás:
 
@@ -232,16 +232,16 @@ legalább 24 órás megfigyelés
 
 9.1 Build
 
-docker build -t cuncibot .
+```docker build -t cuncibot .```
 
 9.2 Run
-
+```
 docker run -d \
   -e BYBIT_API_KEY=your_key \
   -e BYBIT_API_SECRET=your_secret \
   --name cuncibot \
   cuncibot
-
+```
 
 ---
 
@@ -249,7 +249,7 @@ docker run -d \
 
 A bot JSONL formátumban logol:
 
-grid_bot_log.jsonl
+```grid_bot_log.jsonl```
 
 Események:
 
